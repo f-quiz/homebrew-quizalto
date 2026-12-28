@@ -7,11 +7,11 @@ class Quizalto < Formula
   on_macos do
     on_arm do
       url "https://www.dev.quizalto.com/assets/cli/vcf1e7f4/quizalto-darwin-arm64"
-      sha256 "c39dece6802655d2ec10ddb00dd5a6779aaf67f718c3f2f982ab702cfd195fc8"
+      sha256 "8858e8c3aceef34d443b25c6e014898c18a4cd8fd37ef3ffd91368159664cc74"
     end
     on_intel do
       url "https://www.dev.quizalto.com/assets/cli/vcf1e7f4/quizalto-darwin-amd64"
-      sha256 "ea3e12c24a0eca85b71627dd48d5e69cc5ad8df66ca67842b65905771687a565"
+      sha256 "ef28cbb214f425897fcf0fd289078a39faf05e9eead5c6361ec5bd7ba20d5a9f"
     end
   end
 
