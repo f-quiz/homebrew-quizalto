@@ -1,17 +1,17 @@
 class Quizalto < Formula
   desc "Quizalto CLI - Interact with the Quizalto API from your terminal"
   homepage "https://www.quizalto.com"
-  version "0d52d5d"
+  version "2081d12"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://www.quizalto.com/assets/cli/v0d52d5d/quizalto-darwin-arm64"
-      sha256 "117561f56d355c760cb6bbd95fcde835696223a2561789b49c5e94c3916393d3"
+      url "https://www.dev.quizalto.com/assets/cli/v2081d12/quizalto-darwin-arm64"
+      sha256 "3f7e764112cdaabed191fb8525d73e47398e7604389f7d09544de3404164fcf9"
     end
     on_intel do
-      url "https://www.quizalto.com/assets/cli/v0d52d5d/quizalto-darwin-amd64"
-      sha256 "d8a20cae10a48eace3c0a439873cc7a856a581deaf28e198b15b6d874505de52"
+      url "https://www.dev.quizalto.com/assets/cli/v2081d12/quizalto-darwin-amd64"
+      sha256 "6019e7442e51058717ece20a24dee4d3720ac76cec1f0b30cc403c7d267ebfc6"
     end
   end
 
